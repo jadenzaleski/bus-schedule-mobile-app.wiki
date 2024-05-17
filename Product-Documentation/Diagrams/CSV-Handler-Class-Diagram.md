@@ -1,0 +1,5 @@
+![image](uploads/fa0bc08b2dac361a72ea2edd727893d2/image.png)
+
+This class diagram visualizes how the data we use for our application is stored into specific classes and how it is related to one another. All the data is taken directly from the CORe Information website, and is stored in a downloadable `.zip` file which our project both processes and manipulates for the purposes of our application. This processing occurs in the `CSVHandler.Kt` file, and the classes shown above in the diagram are defined in that file as well.
+
+This diagram is most useful in dealing with creating optimal routes for the route generation page of our bus application. Through the associations between these spreadsheet files, we will be able to create a graph connecting various nodes (representing different bus stops), and using an optimization algorithm (such as Djikstra's), we will be able to both create and find the best routes the user should take in order to get from one specified destination to another. 
